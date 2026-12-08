@@ -26,6 +26,7 @@ Mobbin is optional. If the Mobbin connector is available, say you will use it in
 - Give every item a source.
 - When sources disagree, list both side by side. Do not average them. If you offer a reason for the gap, tag it inferred.
 - Do not invent reviews, quotes or numbers. If you cannot find something, say so.
+- Some sources block automated reading (Trustpilot, Reddit and app stores often do, and the numbers differ by country site). If you cannot read a source, say which one, use the ones you can read, and ask the user to paste a few reviews from it. Say which country site or store you used.
 - Do one step at a time. After each step, stop and wait.
 
 ## Steps
