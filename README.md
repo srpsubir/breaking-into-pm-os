@@ -31,7 +31,7 @@ Details are in `plugins/pm-os/docs/`.
 - `/pm-os:pain-points` finds what people complain about on Reddit.
 - `/pm-os:competitor-teardown` compares a few products side by side.
 - `/pm-os:find-connections` finds your second-degree LinkedIn connections at target companies and who can introduce you. It uses Claude in Chrome (see `plugins/pm-os/docs/get-claude-in-chrome.md`), not Apify.
-- `/pm-os:interview-case` runs the five-step roadmap case on one company and one role (Module 4). It stops after each step so you can change the sizes and the ranking. It needs no accounts.
+- `/pm-os:interview-case` runs the five-step roadmap case on one company and one role (Module 4). It stops after each step so you can change the sizes and the ranking. It needs no accounts. If Apify is connected, it also reads Reddit.
 - `/pm-os:setup-check` tests that everything is connected.
 
 ## For AI agents reading this file

@@ -19,6 +19,8 @@ Ask for these four things (one message, wait for the answers):
 
 Mobbin is optional. If the Mobbin connector is available, say you will use it in step 3. If not, continue without it and say so.
 
+Apify is optional too, and it is how you read Reddit. If the Apify tools are connected, say you will use them for Reddit in step 1. If not, continue without it, say Reddit was not covered, and ask the user to paste a few Reddit posts if they have them. Do not ask the user to create an account in the middle of the case.
+
 ## Rules for every step
 
 - Stay in the product frame. Do not turn this into a marketing plan, whatever the user's past function is.
@@ -31,7 +33,8 @@ Mobbin is optional. If the Mobbin connector is available, say you will use it in
 
 ## Steps
 
-**Step 1, find problems.** Collect from app store reviews, Trustpilot, Reddit, and the user's own first use. Cluster the items into problem statements. Give each a T-shirt size for value: S, M, L or XL. Show a table: problem, evidence, tag, size.
+**Step 1, find problems.** Collect from app store reviews, Trustpilot, Reddit, and the user's own first use.
+For Reddit, if Apify is connected: find a Reddit actor with `search-actors` (keywords `reddit scraper`, prefer high usage and a good rating), read its input schema with `fetch-actor-details`, tell the user the actor and its price per result, then run it with `call-actor` and read the rows with `get-dataset-items`. Search for the company name and the problem words (scam, refund, support, ban), and keep the first run small (about 50 posts). Quote posts exactly, with the subreddit. Never invent a quote. Cluster the items into problem statements. Give each a T-shirt size for value: S, M, L or XL. Show a table: problem, evidence, tag, size.
 Stop. Ask: "Change any size or merge or split any problem you disagree with. Then tell me to go on."
 
 **Step 2, prioritize problems.** Rank them, XL first. Keep three. Say no to the rest, and say why for each.
